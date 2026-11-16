@@ -14,6 +14,7 @@ Bine ați venit! Aici găsiți materialele pentru laboratoarele de ITBI.
 | 4 | [Programarea shell](labs/lab4.md) |
 | 5 | [Lucrul în rețea](labs/lab5.md) |
 | 6 | [Controlul versiunilor](labs/lab6.md) |
+| 7 | [Coding agents](labs/lab7.md) |
 
 ## Cum lucrăm
 

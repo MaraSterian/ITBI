@@ -21,6 +21,7 @@ nav = [
     { "Laboratorul 4: Programarea shell" = "labs/lab4.md" },
     { "Laboratorul 5: Lucrul în rețea" = "labs/lab5.md" },
     { "Laboratorul 6: Controlul versiunilor" = "labs/lab6.md" },
+    { "Laboratorul 7: Coding agents" = "labs/lab7.md" },
   ] },
 ]
 
